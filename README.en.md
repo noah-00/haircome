@@ -46,3 +46,7 @@ I had two goals: give users enough information to choose with confidence, and gi
     <td>Find care facilities to approach from a database of about 450,000 facilities built from government open data, and log your visits.</td>
   </tr>
 </table>
+
+## Tech
+
+Next.js 16 (App Router), TypeScript, Tailwind CSS, Prisma, Neon (PostgreSQL), Trigger.dev, OpenAI API, Puppeteer, Resend, Vercel

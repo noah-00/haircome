@@ -46,3 +46,7 @@
     <td>国の公開データから作った約45万件の施設データベースから営業先を探し、訪問の記録を残せます。</td>
   </tr>
 </table>
+
+## 技術
+
+Next.js 16（App Router）, TypeScript, Tailwind CSS, Prisma, Neon（PostgreSQL）, Trigger.dev, OpenAI API, Puppeteer, Resend, Vercel
