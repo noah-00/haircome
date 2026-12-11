@@ -21,13 +21,6 @@
 
 HairCome helps people find hairdressers who visit homes and care facilities, and contact them. The service is in Japanese and focuses on elderly people, their families, and care facilities. I planned, designed, built, marketed, and run it on my own (April 2026 – present, live).
 
-| Item | Result |
-| --- | --- |
-| Registered hairdressers | 60 in 22 prefectures |
-| Inquiries from users | About 80 in total, from families and from care facilities |
-| Monthly users | About 90 (Apr 2026) → about 860 (Oct–Nov 2026), ~9x |
-| Acquisition | 57% of sessions from organic search |
-
 ## Why I built it
 
 I used to work as a hairdresser. I believed home-visit hairdressing would keep growing as Japan ages, but when I searched online, I could hardly find a site that showed prices, service areas, and photos of the work.
